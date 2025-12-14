@@ -30,7 +30,7 @@ export interface Level {
   backgroundColor: string
   obstacleSpeed: number
   gapHeight: number
-  obstacleFrequency: number
+  gapFrequency: number
   unlocked: boolean
 }
 
