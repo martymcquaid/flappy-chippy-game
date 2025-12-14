@@ -26,7 +26,7 @@ const Game: React.FC = () => {
   })
   
   const [obstacles, setObstacles] = useState<Obstacle[]>([])
-  const [currentLevel, setCurrentLevel] = useState<Level>({
+  const [currentLevel] = useState<Level>({
     id: 1,
     name: "Sky Adventure",
     description: "Navigate through the clouds",

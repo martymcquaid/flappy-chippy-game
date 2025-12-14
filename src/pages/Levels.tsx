@@ -95,14 +95,7 @@ const Levels: React.FC = () => {
     }
   }, [])
   
-  const getDifficultyColor = (difficulty: string) => {
-    switch (difficulty) {
-      case 'easy': return 'text-green-400'
-      case 'medium': return 'text-yellow-400'
-      case 'hard': return 'text-red-400'
-      default: return 'text-gray-400'
-    }
-  }
+
   
   const getDifficultyBadge = (difficulty: string) => {
     switch (difficulty) {
